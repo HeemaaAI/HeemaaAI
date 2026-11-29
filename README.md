@@ -8,11 +8,12 @@
 
 ## 👋 About Me
 
-I'm **Ibrahiem** — an AI & Data enthusiast from Egypt 🇪🇬 building end-to-end projects that turn **raw data into intelligent products**:
+I'm **Ibrahiem Montaser** — a **Junior AI Engineer** from Damanhour, Egypt 🇪🇬, a **final-year Machine Intelligence student at Menoufia University** (2023–2027). I build end-to-end projects that turn **raw data into intelligent products**:
 
 - 🔭 Currently building **AI-powered data pipelines** (news analytics, ETL, RAG chatbots)
-- 🧠 Interested in **Machine Learning, Deep Learning, LLMs & RAG**
-- ⚡ Working with **Databricks, PySpark, Hugging Face & Flask**
+- 🧠 Focus: **Machine Learning, Deep Learning, Computer Vision, NLP & Generative AI**
+- ⚡ Working with **LangChain, LangGraph, Hugging Face, FastAPI & Docker**
+- 🏢 Internships: **Computer Vision @ NTI** · **Data Engineering @ DEPI (Microsoft)**
 - 📦 **55+ public projects** on GitHub and counting
 - 🎯 Goal: grow into a professional **AI / Data Engineer**
 
@@ -34,6 +35,9 @@ I'm **Ibrahiem** — an AI & Data enthusiast from Egypt 🇪🇬 building end-to
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 
 **Data Engineering**
 
@@ -47,6 +51,9 @@ I'm **Ibrahiem** — an AI & Data enthusiast from Egypt 🇪🇬 building end-to
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Telegram](https://img.shields.io/badge/Telegram%20Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 
 </div>
 
@@ -56,12 +63,12 @@ I'm **Ibrahiem** — an AI & Data enthusiast from Egypt 🇪🇬 building end-to
 
 | Project | What it does | Stack |
 |---|---|---|
+| ⚖️ [egyptian-legal-ai](https://github.com/HeemaaAI/egyptian-legal-ai) | Multi-agent Legal AI Assistant for the Egyptian Civil Code, with semantic caching & conversational memory | LangGraph · ChromaDB · FastAPI · Docker |
+| 🏥 [medical-rag-chatbot](https://github.com/HeemaaAI/medical-rag-chatbot) | End-to-end RAG chatbot for medical question answering over documents | LangChain · Pinecone · Hugging Face · Flask |
 | 🤖 [AI-News-Analytics-Pipeline](https://github.com/HeemaaAI/AI-News-Analytics-Pipeline) | Collects world news from RSS, processes it in Databricks, summarizes & classifies it with AI, and sends alerts to Telegram | PySpark · Databricks · Hugging Face · Flask · Telegram |
-| 🏥 [medical-rag-chatbot](https://github.com/HeemaaAI/medical-rag-chatbot) | RAG chatbot answering medical questions from documents | Python · LLMs · RAG |
-| 🌦️ [Weather-ETL-Pipeline_API](https://github.com/HeemaaAI/Weather-ETL-Pipeline_API) | ETL pipeline pulling weather data from APIs into a clean, queryable dataset | Python · APIs · ETL |
+| 🏭 [predictive-maintenance-api](https://github.com/HeemaaAI/predictive-maintenance-api) | Predictive maintenance classifier served as an API, with a feature pipeline from raw sensor data | XGBoost · FastAPI · Docker |
 | 🧠 [Brain-Tumor-Segmentation-project](https://github.com/HeemaaAI/Brain-Tumor-Segmentation-project) | Deep-learning segmentation of brain tumors in medical images | Deep Learning · Computer Vision |
-| 🎓 [Student Data Engineering Pipeline](https://github.com/HeemaaAI/-Student-Data-Engineering-Pipeline-extract-data-from-mongo-and-use-py-spark-and-hdfs) | Extracts data from MongoDB and processes it with PySpark & HDFS | MongoDB · PySpark · HDFS |
-| 💼 [Wuzzuf-Scraper](https://github.com/HeemaaAI/Wuzzuf-Scraper) | Scrapes job listings from Wuzzuf for analysis | Python · Web Scraping |
+| 🌦️ [Weather-ETL-Pipeline_API](https://github.com/HeemaaAI/Weather-ETL-Pipeline_API) | ETL pipeline pulling weather data from APIs into a clean, queryable dataset | Python · APIs · ETL |
 
 ---
 
@@ -83,6 +90,7 @@ I'm **Ibrahiem** — an AI & Data enthusiast from Egypt 🇪🇬 building end-to
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-HeemaaAI-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HeemaaAI)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ibrahiem%20Montaser-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](http://www.linkedin.com/in/ibrahiem-montaser-378419337)
 
 ⭐ *If you like a project, give it a star — it helps a lot!*
 
